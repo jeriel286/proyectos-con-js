@@ -1,0 +1,47 @@
+
+body {
+    background: #22223b;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+main {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+}
+
+h1 {
+    color: #4935a8;
+}
+
+input[type="text"] {
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+.rango {
+    margin: 15px;
+}
+
+button {
+    background: #4935a8;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#resultado {
+    background: #eeeeF5;
+    padding: 15px;
+    margin-top: 10px;
+    overflow-wrap: anywhere;
+}
